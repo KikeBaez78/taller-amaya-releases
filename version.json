@@ -1,16 +1,16 @@
 {
-  "version": "1.3.5",
-  "releaseDate": "2026-11-25",
-  "title": "Versión Oficial v1.3.5 - Edición de Empresas y Vehículos en Bitácora y CRM",
-  "description": "Permite editar empresas (Razón Social, RFC, Encargado, Dirección, Teléfonos) y vehículos (Placas, No. Económico, Marca, Modelo, Año, Odómetro, VIN, Chofer) sin perder datos ni revertirse en sincronización.",
+  "version": "1.3.6",
+  "releaseDate": "2026-11-30",
+  "title": "Versión Oficial v1.3.6 - Descarga Directa de PDF en Remisión y Cotizador",
+  "description": "Descarga directa de archivos PDF (.pdf) en 1 clic para Remisión y Cotización Rápida, con apertura síncrona sin bloqueo de ventanas emergentes y motor html2pdf offline.",
   "changelog": [
-    "✏️ EDICIÓN DE EMPRESAS: Permite modificar Razón Social, RFC, Encargado, Dirección, Teléfonos, Correos y Días de crédito en Flotillas & CRM.",
-    "🚗 EDICIÓN DE VEHÍCULOS: Permite corregir Placas, No. Económico, Marca, Modelo, Año, Color, Odómetro, VIN y Chofer directamente desde la Bitácora y Flotillas.",
-    "🔄 CASCADA AUTOMÁTICA: Al cambiar placas o datos del auto, se actualizan de inmediato las órdenes de trabajo asociadas y la Bahía.",
-    "🚐 CATÁLOGO DE UNIDADES PRECARGADAS: Autollenado de datos de vehículos de empresas en 1 clic en Recepción.",
-    "🔒 PRIVACIDAD EN BAHÍA Y PIN 2036: Blindaje de costos y porcentajes exclusivo para Reyna Amaya.",
-    "🚀 ARRANQUE ULTRAESTABLE: Motor standalone probado de alta velocidad."
+    "📥 DESCARGA DIRECTA DE PDF: Botón verde para descargar directamente el archivo .pdf (Remisión o Cotización) sin depender del menú de impresora.",
+    "⚡ APERTURA SÍNCRONA SIN BLOQUEOS: Eliminación del bloqueo de ventanas emergentes (pop-ups) en Chrome, Edge, Safari y tablets.",
+    "📄 FORMATO OFICIAL CARTA PARA COTIZADOR Y REMISIÓN: Diseño formal con logo, datos fiscales, tabla técnica y nota legal para ambos modos.",
+    "✏️ EDICIÓN DE EMPRESAS Y VEHÍCULOS: Modificación de datos en CRM y Bitácora con guardado atómico.",
+    "🔒 PRIVACIDAD TOTAL EN BAHÍA: Cero montos ni comisiones para empleados, protegido con PIN 2036.",
+    "🚀 ARRANQUE NATIVO Y ESTABLE: Motor standalone probado de alta velocidad."
   ],
-  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.3.5.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.3.6.zip",
   "mandatory": false
 }
