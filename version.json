@@ -1,15 +1,15 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "releaseDate": "2026-12-11",
-  "title": "Versión Oficial v1.4.0 - Pestaña Cotización con Historial por Placa y Creación Libre",
-  "description": "Nuevo botón 'Cotización' en el menú lateral para crear cotizaciones nuevas (sin necesidad de dejar el carro) y consultar el historial completo ligado a cada vehículo o placa.",
+  "title": "Versión Oficial v1.4.1 - Motor, Cilindros y Tipo en Vehículos/PDF y Cero Duplicados en Bahía",
+  "description": "Agrega Motor, Cilindros y Tipo editables en Flotillas, Bitácora y Cotizaciones (visibles en el PDF), y consolida mecánicos duplicados en una sola columna en Bahía.",
   "changelog": [
-    "📋 NUEVA PESTAÑA 'COTIZACIÓN' EN EL MENÚ LATERAL: Botón directo para crear cotizaciones nuevas (aunque el carro no se quede en el taller) y consultar el historial completo ligado a cada placa o vehículo.",
-    "🚗 COTIZACIONES GUARDADAS E HISTORIAL UNIFICADO: Muestra tanto las cotizaciones independientes como las cotizaciones de partes hechas dentro de las órdenes de trabajo, con opción a Convertir a Orden.",
+    "🚗 MOTOR, CILINDROS Y TIPO EN VEHÍCULOS Y PDF: Campos editables en Cotizaciones, Flotillas y Bitácora para que el PDF muestre completas todas las columnas (Marca, Modelo, Motor, Cilindros, Tipo, Color y Placas).",
+    "👨‍🔧 CERO MECÁNICOS DUPLICADOS EN BAHÍA: Consolida automáticamente mecánicos repetidos por nombre en una sola columna con todos sus trabajos agrupados.",
+    "📋 PESTAÑA 'COTIZACIÓN' EN EL MENÚ LATERAL: Crea cotizaciones nuevas sin dejar el carro y consulta el historial por placa.",
     "💰 ANTICIPO EN EDITAR ORDEN, PRESUPUESTO Y COTIZACIÓN: Control completo de Anticipo ($), Fecha, Método de Pago y Saldo Restante.",
-    "🔢 NÚMERO DE ORDEN (FOLIO) 100% MODIFICABLE: Botón rápido de lápiz junto al folio #09XX (con PIN 2036) y validación anti-duplicados.",
-    "🏪 REFACCIONARIAS INTEGRADAS: Autozone, Mafra, Del valle, Motorman, Agencia, Usa 🇺🇸, Yonke y Otros."
+    "🔢 NÚMERO DE ORDEN (FOLIO) 100% MODIFICABLE: Botón rápido de lápiz junto al folio #09XX (con PIN 2036) y validación anti-duplicados."
   ],
-  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.4.0.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.4.1.zip",
   "mandatory": false
 }
