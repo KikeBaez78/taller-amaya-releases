@@ -1,15 +1,15 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "releaseDate": "2026-12-11",
-  "title": "Versión Oficial v1.4.1 - Motor, Cilindros y Tipo en Vehículos/PDF y Cero Duplicados en Bahía",
-  "description": "Agrega Motor, Cilindros y Tipo editables en Flotillas, Bitácora y Cotizaciones (visibles en el PDF), y consolida mecánicos duplicados en una sola columna en Bahía.",
+  "title": "Versión Oficial v1.4.2 - Guardado de Motor/Cilindros/Tipo en Cotizaciones y Unificación de Mecánicos",
+  "description": "Corrige el guardado de Motor, Cilindros y Tipo en cotizaciones y vehículos para que aparezcan en el PDF, y agrega botón 'Unificar' para fusionar mecánicos duplicados.",
   "changelog": [
-    "🚗 MOTOR, CILINDROS Y TIPO EN VEHÍCULOS Y PDF: Campos editables en Cotizaciones, Flotillas y Bitácora para que el PDF muestre completas todas las columnas (Marca, Modelo, Motor, Cilindros, Tipo, Color y Placas).",
-    "👨‍🔧 CERO MECÁNICOS DUPLICADOS EN BAHÍA: Consolida automáticamente mecánicos repetidos por nombre en una sola columna con todos sus trabajos agrupados.",
-    "📋 PESTAÑA 'COTIZACIÓN' EN EL MENÚ LATERAL: Crea cotizaciones nuevas sin dejar el carro y consulta el historial por placa.",
-    "💰 ANTICIPO EN EDITAR ORDEN, PRESUPUESTO Y COTIZACIÓN: Control completo de Anticipo ($), Fecha, Método de Pago y Saldo Restante.",
-    "🔢 NÚMERO DE ORDEN (FOLIO) 100% MODIFICABLE: Botón rápido de lápiz junto al folio #09XX (con PIN 2036) y validación anti-duplicados."
+    "✅ GUARDADO DE MOTOR, CILINDROS Y TIPO EN COTIZACIONES Y VEHÍCULOS: Al guardar una cotización, ahora se guardan también Motor, Cilindros y Tipo en el vehículo y salen completos al abrir el PDF.",
+    "🔄 BOTÓN 'UNIFICAR' MECÁNICOS DUPLICADOS EN TALLER & COMISIONES: Permite pasar todas las órdenes de un mecánico repetido (ej. RAFAEL -> RAFAEL AMAYA) y borrar el duplicado en 1 clic.",
+    "👨‍🔧 NOMBRES CLAROS EN BAHÍA: Diferencia mecánicos con primer nombre igual (ej. + REY A. y + REY D.) y evita órdenes duplicadas por columna.",
+    "🚗 MOTOR, CILINDROS Y TIPO EDITABLES EN FLOTILLAS Y BITÁCORA: Captura y edición completa del vehículo.",
+    "📋 PESTAÑA 'COTIZACIÓN' EN EL MENÚ LATERAL: Historial unificado y creación libre sin dejar el carro."
   ],
-  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.4.1.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.4.2.zip",
   "mandatory": false
 }
