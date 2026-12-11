@@ -1,16 +1,15 @@
 {
-  "version": "1.3.7",
-  "releaseDate": "2026-12-10",
-  "title": "Versión Oficial v1.3.7 - Cotización de Partes 100% Modificable con Refaccionarias",
-  "description": "Módulo opcional dentro de cada orden para cotizar refacciones (Cantidad, Refaccionaria, Precio Taller, Porcentaje, Precio Público, Anticipos y Restante) sin alterar la orden original.",
+  "version": "1.3.8",
+  "releaseDate": "2026-12-11",
+  "title": "Versión Oficial v1.3.8 - Anticipos en Presupuestos y Folio Consecutivo Modificable",
+  "description": "Permite agregar y editar Anticipo + Saldo Restante directamente en Presupuestos, y modificar el número de orden consecutivo con un clic (con validación anti-duplicados).",
   "changelog": [
-    "📦 COTIZACIÓN DE PARTES 100% MODIFICABLE: Nuevo botón directo dentro de cada orden para cotizar refacciones sin alterar la orden original.",
-    "🏪 LISTA DE REFACCIONARIAS INTEGRADA: Selecciona Autozone, Mafra, Del valle, Motorman, Agencia, Usa 🇺🇸, Yonke u Otros (con texto libre) por cada pieza.",
-    "💰 PRECIO TALLER, PORCENTAJE Y PRECIO PÚBLICO: Cálculo automático de ganancia interna con total privacidad (en el PDF del cliente solo sale Precio Público).",
-    "📅 CONTROL DE ANTICIPOS Y RESTANTE: Registro de Anticipo, Fecha de Anticipo, Mano de Obra, Total sin IVA y Restante.",
-    "📥 DESCARGA DIRECTA DE PDF: Descarga inmediata en archivo .pdf tanto en Remisión, Cotizador Rápido y Cotización de Partes.",
+    "💰 ANTICIPO DIRECTO EN PRESUPUESTOS: Ahora puedes registrar el Anticipo ($), Fecha y Método de Pago directamente al armar el presupuesto, con cálculo automático de Saldo Restante.",
+    "🔢 NÚMERO DE ORDEN (FOLIO) 100% MODIFICABLE: Nuevo botón rápido de lápiz junto al folio #09XX en Órdenes de Trabajo (con PIN 2036) y validación anti-duplicados.",
+    "📦 COTIZACIÓN DE PARTES CON REFACCIONARIAS: Lista desplegable de Autozone, Mafra, Del valle, Motorman, Agencia, Usa 🇺🇸, Yonke y Otros dentro de cada orden.",
+    "📥 DESCARGA DIRECTA DE PDF: Descarga inmediata en archivo .pdf en Remisión, Cotizador Rápido y Cotización de Partes.",
     "🔒 PRIVACIDAD TOTAL EN BAHÍA: Cero montos ni comisiones para empleados, protegido con PIN 2036."
   ],
-  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.3.7.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.3.8.zip",
   "mandatory": false
 }
