@@ -1,15 +1,15 @@
 {
-  "version": "1.3.9",
+  "version": "1.4.0",
   "releaseDate": "2026-12-11",
-  "title": "Versión Oficial v1.3.9 - Anticipo también disponible al Editar Orden",
-  "description": "Agrega el apartado completo de Anticipo, Fecha, Método de Pago y Saldo Restante dentro de Editar Orden, sincronizado con Presupuesto y Caja.",
+  "title": "Versión Oficial v1.4.0 - Pestaña Cotización con Historial por Placa y Creación Libre",
+  "description": "Nuevo botón 'Cotización' en el menú lateral para crear cotizaciones nuevas (sin necesidad de dejar el carro) y consultar el historial completo ligado a cada vehículo o placa.",
   "changelog": [
-    "💰 ANTICIPO TAMBIÉN EN EDITAR ORDEN: Ahora puedes agregar o modificar el Anticipo ($), Fecha, Método de Pago y Saldo Restante tanto en 'Editar Orden' como en 'Presupuesto' y 'Cotización Partes'.",
-    "🔢 NÚMERO DE ORDEN (FOLIO) 100% MODIFICABLE: Botón rápido de lápiz junto al folio #09XX en Órdenes de Trabajo (con PIN 2036) y validación anti-duplicados.",
-    "📦 COTIZACIÓN DE PARTES CON REFACCIONARIAS: Lista desplegable de Autozone, Mafra, Del valle, Motorman, Agencia, Usa 🇺🇸, Yonke y Otros dentro de cada orden.",
-    "📥 DESCARGA DIRECTA DE PDF: Descarga inmediata en archivo .pdf en Remisión, Cotizador Rápido y Cotización de Partes.",
-    "🔒 PRIVACIDAD TOTAL EN BAHÍA: Cero montos ni comisiones para empleados, protegido con PIN 2036."
+    "📋 NUEVA PESTAÑA 'COTIZACIÓN' EN EL MENÚ LATERAL: Botón directo para crear cotizaciones nuevas (aunque el carro no se quede en el taller) y consultar el historial completo ligado a cada placa o vehículo.",
+    "🚗 COTIZACIONES GUARDADAS E HISTORIAL UNIFICADO: Muestra tanto las cotizaciones independientes como las cotizaciones de partes hechas dentro de las órdenes de trabajo, con opción a Convertir a Orden.",
+    "💰 ANTICIPO EN EDITAR ORDEN, PRESUPUESTO Y COTIZACIÓN: Control completo de Anticipo ($), Fecha, Método de Pago y Saldo Restante.",
+    "🔢 NÚMERO DE ORDEN (FOLIO) 100% MODIFICABLE: Botón rápido de lápiz junto al folio #09XX (con PIN 2036) y validación anti-duplicados.",
+    "🏪 REFACCIONARIAS INTEGRADAS: Autozone, Mafra, Del valle, Motorman, Agencia, Usa 🇺🇸, Yonke y Otros."
   ],
-  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.3.9.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.4.0.zip",
   "mandatory": false
 }
