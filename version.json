@@ -1,15 +1,15 @@
 {
-  "version": "1.3.8",
+  "version": "1.3.9",
   "releaseDate": "2026-12-11",
-  "title": "Versión Oficial v1.3.8 - Anticipos en Presupuestos y Folio Consecutivo Modificable",
-  "description": "Permite agregar y editar Anticipo + Saldo Restante directamente en Presupuestos, y modificar el número de orden consecutivo con un clic (con validación anti-duplicados).",
+  "title": "Versión Oficial v1.3.9 - Anticipo también disponible al Editar Orden",
+  "description": "Agrega el apartado completo de Anticipo, Fecha, Método de Pago y Saldo Restante dentro de Editar Orden, sincronizado con Presupuesto y Caja.",
   "changelog": [
-    "💰 ANTICIPO DIRECTO EN PRESUPUESTOS: Ahora puedes registrar el Anticipo ($), Fecha y Método de Pago directamente al armar el presupuesto, con cálculo automático de Saldo Restante.",
-    "🔢 NÚMERO DE ORDEN (FOLIO) 100% MODIFICABLE: Nuevo botón rápido de lápiz junto al folio #09XX en Órdenes de Trabajo (con PIN 2036) y validación anti-duplicados.",
+    "💰 ANTICIPO TAMBIÉN EN EDITAR ORDEN: Ahora puedes agregar o modificar el Anticipo ($), Fecha, Método de Pago y Saldo Restante tanto en 'Editar Orden' como en 'Presupuesto' y 'Cotización Partes'.",
+    "🔢 NÚMERO DE ORDEN (FOLIO) 100% MODIFICABLE: Botón rápido de lápiz junto al folio #09XX en Órdenes de Trabajo (con PIN 2036) y validación anti-duplicados.",
     "📦 COTIZACIÓN DE PARTES CON REFACCIONARIAS: Lista desplegable de Autozone, Mafra, Del valle, Motorman, Agencia, Usa 🇺🇸, Yonke y Otros dentro de cada orden.",
     "📥 DESCARGA DIRECTA DE PDF: Descarga inmediata en archivo .pdf en Remisión, Cotizador Rápido y Cotización de Partes.",
     "🔒 PRIVACIDAD TOTAL EN BAHÍA: Cero montos ni comisiones para empleados, protegido con PIN 2036."
   ],
-  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.3.8.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.3.9.zip",
   "mandatory": false
 }
