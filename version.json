@@ -1,15 +1,15 @@
 {
-  "version": "1.4.2",
-  "releaseDate": "2026-12-11",
-  "title": "Versión Oficial v1.4.2 - Guardado de Motor/Cilindros/Tipo en Cotizaciones y Unificación de Mecánicos",
-  "description": "Corrige el guardado de Motor, Cilindros y Tipo en cotizaciones y vehículos para que aparezcan en el PDF, y agrega botón 'Unificar' para fusionar mecánicos duplicados.",
+  "version": "1.4.3",
+  "releaseDate": "2026-12-12",
+  "title": "Versión Oficial v1.4.3 - Modelo (Año) Unificado en PDF y Auto-Limpieza de Mecánicos Duplicados",
+  "description": "Unifica Modelo (Año) en Cotizaciones y PDF sin paréntesis, y limpia automáticamente mecánicos con nombre idéntico en Taller & Comisiones.",
   "changelog": [
-    "✅ GUARDADO DE MOTOR, CILINDROS Y TIPO EN COTIZACIONES Y VEHÍCULOS: Al guardar una cotización, ahora se guardan también Motor, Cilindros y Tipo en el vehículo y salen completos al abrir el PDF.",
-    "🔄 BOTÓN 'UNIFICAR' MECÁNICOS DUPLICADOS EN TALLER & COMISIONES: Permite pasar todas las órdenes de un mecánico repetido (ej. RAFAEL -> RAFAEL AMAYA) y borrar el duplicado en 1 clic.",
-    "👨‍🔧 NOMBRES CLAROS EN BAHÍA: Diferencia mecánicos con primer nombre igual (ej. + REY A. y + REY D.) y evita órdenes duplicadas por columna.",
-    "🚗 MOTOR, CILINDROS Y TIPO EDITABLES EN FLOTILLAS Y BITÁCORA: Captura y edición completa del vehículo.",
-    "📋 PESTAÑA 'COTIZACIÓN' EN EL MENÚ LATERAL: Historial unificado y creación libre sin dejar el carro."
+    "🚗 MODELO (AÑO) UNIFICADO Y PDF LIMPIO: Un solo campo claro 'Modelo (Año)' (ej. 2009) y 'Tipo / Línea' (ej. RUBICON), sin paréntesis ni repeticiones en el PDF.",
+    "🧹 LIMPIEZA AUTOMÁTICA DE MECÁNICOS DUPLICADOS: Al entrar a Taller & Comisiones, fusiona automáticamente mecánicos con nombre idéntico (como dos JOSE JACOBO o dos ALEXIS) sin perder órdenes.",
+    "🔄 BOTÓN 'UNIFICAR' EN MECÁNICOS: Permite fusionar registros con nombres distintos (ej. RAFAEL -> RAFAEL AMAYA) en 1 clic.",
+    "✅ GUARDADO DE MOTOR, CILINDROS Y TIPO EN COTIZACIONES Y VEHÍCULOS: Persistencia total en disco y en PDF.",
+    "👨‍🔧 NOMBRES CLAROS EN BAHÍA: Diferencia mecánicos y evita órdenes duplicadas por columna."
   ],
-  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.4.2.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.4.3.zip",
   "mandatory": false
 }
