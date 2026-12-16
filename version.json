@@ -1,15 +1,15 @@
 {
-  "version": "1.4.4",
-  "releaseDate": "2026-12-12",
-  "title": "Versión Oficial v1.4.4 - Nota por Defecto en Cotizaciones y PDF",
-  "description": "Establece la nota por defecto 'ESTA COTIZACION ESTA SUJETA A CAMBIOS Y/O MODIFICACIONES SIN PREVIO AVISO' en Cotizaciones y PDF, eliminando el texto anterior de vigencia.",
+  "version": "1.4.5",
+  "releaseDate": "2026-12-16",
+  "title": "Versión Oficial v1.4.5 - Campos Completos de Vehículo en Remisión y Cotizador Rápido",
+  "description": "Agrega campos separados de Marca, Modelo (Año), Tipo/Línea, Motor, Cilindros, Color y Placas en Remisión Oficial y Cotizador Rápido para llenar las 7 columnas del PDF.",
   "changelog": [
-    "📝 NOTA POR DEFECTO EN COTIZACIONES Y PDF: Se estableció 'ESTA COTIZACION ESTA SUJETA A CAMBIOS Y/O MODIFICACIONES SIN PREVIO AVISO' y se retiró el texto anterior de vigencia.",
-    "🚗 MODELO (AÑO) UNIFICADO Y PDF LIMPIO: Un solo campo claro 'Modelo (Año)' (ej. 2009) y 'Tipo / Línea' (ej. RUBICON), sin paréntesis ni repeticiones en el PDF.",
-    "🧹 LIMPIEZA AUTOMÁTICA DE MECÁNICOS DUPLICADOS: Al entrar a Taller & Comisiones, fusiona automáticamente mecánicos con nombre idéntico sin perder órdenes.",
-    "🔄 BOTÓN 'UNIFICAR' EN MECÁNICOS: Permite fusionar registros con nombres distintos (ej. RAFAEL -> RAFAEL AMAYA) en 1 clic.",
+    "🚗 DATOS COMPLETOS EN REMISIÓN Y COTIZADOR RÁPIDO: Campos separados para Marca, Modelo (Año), Tipo/Línea, Motor, Cilindros, Color y Placas, llenando las 7 columnas completas del PDF.",
+    "📝 NOTA POR DEFECTO EN COTIZACIONES Y PDF: 'ESTA COTIZACION ESTA SUJETA A CAMBIOS Y/O MODIFICACIONES SIN PREVIO AVISO' sin texto de vigencia.",
+    "🧹 LIMPIEZA AUTOMÁTICA DE MECÁNICOS DUPLICADOS: Fusiona automáticamente mecánicos con nombre idéntico sin perder órdenes.",
+    "🔄 BOTÓN 'UNIFICAR' EN MECÁNICOS: Permite fusionar registros con nombres distintos en 1 clic.",
     "✅ GUARDADO DE MOTOR, CILINDROS Y TIPO EN COTIZACIONES Y VEHÍCULOS: Persistencia total en disco y en PDF."
   ],
-  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.4.4.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/kikebaez78/taller-amaya-releases/main/builds/v1.4.5.zip",
   "mandatory": false
 }
